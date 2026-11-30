@@ -1,2 +1,2 @@
 Ana Pilipovic
-verzija 1.0
+verzija 1.1
